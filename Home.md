@@ -4,7 +4,7 @@ Welcome to the archivists-pride wiki!
 
 ## "Wen Launch?"
 
-I'm doing my level best to get the first push of the code out by the end of the day on 8/25/2021 (as I'd love to get the ParaSet viewer in people's hands before the first snapshot on 8/26/2021, but real life has a way of mucking with the best laid plans. I'm knee-deep in some breaking changes that should make things much more stable, and they're taking more time than anticipated.
+I'm doing my level best to get the first push of the code out by the end of the day on 8/25/2021 (as I'd love to get the ParaSet viewer in people's hands before the first snapshot on 8/26/2021), but real life has a way of mucking with the best laid plans. I'm knee-deep in some breaking changes that should make things much more stable, and they're taking more time than anticipated.
 
 ## Ok... so when?
 
