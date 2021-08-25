@@ -8,7 +8,7 @@ I'm doing my level best to get the first push of the code out by the end of the 
 
 ## Ok... so when?
 
-Seriously, I'm hoping for 8/25/2021 but it will probably be in the evening. Wednesdays are really busy for me and I have several hours of coding left (at least) until this thing is ready to fly on someone else's machine... even in an alpha state. I really appreciate your patience!
+Seriously, I'm hoping for 8/25/2021 but it will probably be in the evening. Wednesdays are really busy for me and I have several hours of coding left (at least) until this thing is ready to fly on someone else's machine... even in an alpha state. I really appreciate your patience! So, while I can't promise that 8/25/2021 will be the date, I'm gonna push and see where we get. Let's hope the OpenSea API cooperates...
 
 ## Why isn't it a web page? Wouldn't that be simpler and more accessible for... everyone?
 
