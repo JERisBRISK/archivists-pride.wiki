@@ -4,19 +4,7 @@ Welcome to the archivists-pride wiki!
 
 ## "Wen Launch?"
 
-I'm doing my level best to get the first push of the code out by the end of the day on 8/25/2021 (as I'd love to get the ParaSet viewer in people's hands before the first snapshot on 8/26/2021), but real life has a way of mucking with the best laid plans. I'm knee-deep in some breaking changes that should make things much more stable, and they're taking more time than anticipated.
-
-## Ok... so when?
-
-Seriously, I'm hoping for 8/25/2021 but it will probably be in the evening. Wednesdays are really busy for me and I have several hours of coding left (at least) until this thing is ready to fly on someone else's machine... even in an alpha state. I really appreciate your patience! So, while I can't promise that 8/25/2021 will be the date, I'm gonna push and see where we get. Let's hope the OpenSea API cooperates...
-
-### Update 8/25/2021 10:15PM
-
-Good news and bad news: On the good side, the refactor is nearly complete! The bad news is that I can't finish it tonight, so I'll look to get it out tomorrow (8/26/2021). I've got plans with the missus in the morning, but I should have time late AM to finish the last class refactor, squash a couple of bugs, and release it later in the day. Thanks in advance for your patience, I really hope you enjoy it!
-
-### Update 8/27/2021 12:25AM
-
-Good news! The refactor is nearly complete. All the major features are working again, and I'm now testing and ironing out a few behavioral bugs and tweaking some things prior to launch.
+Version 1.0 Alpha is Out! Grab it here:
 
 ## Why isn't it a web page? Wouldn't that be simpler and more accessible for... everyone?
 
