@@ -4,7 +4,7 @@ Welcome to the archivists-pride wiki!
 
 ## "Wen Launch?"
 
-Version 1.0 Alpha is Out! Grab it here:
+Version 1.0 Alpha is Out! Grab it here: https://github.com/JERisBRISK/archivists-pride/releases
 
 ## Why isn't it a web page? Wouldn't that be simpler and more accessible for... everyone?
 
