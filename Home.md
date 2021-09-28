@@ -17,3 +17,9 @@ All that to say, I realize a web app would more easily serve y'all, so **I'm wor
 (And I'm going to see if I can find a way to keep most of the data access in the browser itself so I don't have to host a database, etc. At least for v1...)
 
 Stay tuned!
+
+## OMG BUGS!
+
+Yup. There are quite a few in there. This is an Alpha after all. Sort of a Tech Preview.
+
+See https://github.com/JERisBRISK/archivists-pride/issues for a full account of the known ones. Feel free to add your own.  Many of these will be obviated by the web version, since I'll be using an entirely different layout and technology stack.
